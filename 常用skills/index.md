@@ -26,6 +26,11 @@ title: 常用Skills
   </div>
   <div class="article-item">
     <div class="article-item-title">
+      <a href="/Awesome-AI-Pedia/ai/chang-yong-skills/Remio 本地知识库和 Agent 上下文">Remio 本地知识库和 Agent 上下文</a>
+    </div>
+  </div>
+  <div class="article-item">
+    <div class="article-item-title">
       <a href="/Awesome-AI-Pedia/ai/chang-yong-skills/code-simplifier的提示词">code-simplifier的提示词</a>
     </div>
   </div>
