@@ -51,7 +51,8 @@
 
 在本指南的编写过程中，参考了以下优质资源：
 
-- **GitHub 热门项目**：[cheahjs/free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources) (目前最完整的免费 API 导航列表)
+- **GitHub 热门项目**：[cheahjs/free-llm-api-resources](https://github.com/cheahjs/free-llm-api-resources)（已失效，404）
+- **GitHub 热门项目**：[mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis)（永久免费 LLM API 列表，持续更新）
 
 
 ---
